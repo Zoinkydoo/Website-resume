@@ -1,0 +1,94 @@
+body {
+  background-image: url('bg2.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  cursor:url("cursorweb1.png"),auto;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #133299;
+  display: flex;
+  font-family:nordigh-demo;
+  justify-content: center;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #3c3c3c
+}
+/*navbar here*/
+@font-face {
+  font-family:; /*custom font 1*/
+  src: url();
+}
+@font-face {
+  font-family:nordigh-demo; /*custom font 1*/
+  src: url(NordighDemo.otf);
+}
+@font-face {
+  font-family:Bansheq; /*custom font 2*/
+  src: url(Bansheq.otf);
+}
+@font-face {
+  font-family:Aboli; /*custom font 3*/
+  src: url(Aboli.otf);
+}
+h1  {
+color: #b3afd0;
+font-family:nordigh-demo;
+}
+h2    {
+color:#f9f9f9;
+font-family:Bansheq;
+text-align:left;
+padding-left:10%;
+text-decoration:underline;
+}
+/*title*/
+img {
+padding-left:10%;
+border-radius:30%;
+object-fit:cover
+}
+p {
+color:#f0f0f0;
+font-family:Aboli;
+text-align:left;
+padding-left:10%;
+}
+.box_1 {
+    background-color: #001980;
+    border-radius: 8px;
+    padding: 40px;
+    width: 250px;
+    float: left;
+    margin-left: 20px;
+	box-shadow: 15px 15px 5px #8282FF;
+}
+.box_2 {
+    background-color: #8282FF;
+    border-radius: 8px;
+    padding: 40px;
+    width: 500px;
+    float: left;
+    margin-left: 100px;
+	margin-top:15px;
+	box-shadow: 15px 15px 5px #001980;
+}
+/*content here*/
+.song_2 {
+left:60%;
+transform: translateX(19%)
+}
+.buttonclicker {
+left:60%;
+transform: translateX(50%)
+}

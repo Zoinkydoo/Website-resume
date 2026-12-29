@@ -1,0 +1,95 @@
+body {
+  background-image: url('Twitter.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  cursor:url("cursorweb1.png"),auto;
+}
+@font-face {
+  font-family:nordigh-demo; /*custom font 1*/
+  src: url(NordighDemo.otf);
+}
+.box_1 {
+    background-color: #001980;
+    border-radius: 8px;
+    padding: 40px;
+    width: 500px;
+    float: left;
+    margin-left: 20px;
+	box-shadow: 15px 15px 5px #8282FF;
+}
+.box_2 {
+background-color: #001980;
+    border-radius: 8px;
+    padding: 40px;
+    width: 500px;
+    float: left;
+    margin-left: 20px;
+	margin-top:15px;
+	box-shadow: 15px 15px 5px #8282FF;
+}
+/*box text of content*/
+h1   {
+color: #b3afd0;
+font-family:nordigh-demo;
+}
+@font-face {
+  font-family:Bansheq; /*custom font 2*/
+  src: url(Bansheq.otf);
+}
+/*title of the web*/
+h2    {
+color:#f9f9f9;
+font-family:Bansheq;
+text-align:left;
+padding-left:20%;
+text-decoration:underline;
+}
+/*content title*/
+p {
+color:#f0f0f0;
+font-family:Bansheq;
+text-align:left;
+padding-left:20%;
+}
+/*content*/
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #0000ff;
+  display: flex;
+  justify-content: center;
+  font-family:nordigh-demo;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #3c3c3c
+}
+/*navbar*/
+.left_section {
+float:left;
+width:400px;	
+} 
+.left_section audio{
+margin-top:15px;
+width:100%;
+}
+/*audio positioning*/
+.front_page {
+border-radius:25px;
+box-shadow: 15px 15px 5px #8282FF;
+}
+/*image shadow fp1*/
+.front_page2 {
+border-radius:25px;
+box-shadow: 15px 15px 5px #8282FF;
+margin-left:35px;
+margin-bottom:15px;
+}
