@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tangkap Buah</title>
+  <link rel="stylesheet" href="style3.css">
+  <link rel="icon" type="image/x-icon" href="favicon3.ico">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+  <nav class="nav">
+  <a class="nav-link active" aria-current="page" href="index.html">HOME</a>
+  <a class="nav-link" href="profile.html">PROFILE</a>
+</nav>
+</head>
+<body>
+  <main class="game">
+    <header class="top-bar">
+      <h1>Tangkap Buah</h1>
+      <p>Skor <strong id="score">0</strong></p>
+      <p>Tahap <strong id="level">1</strong></p>
+      <p>Terbaik <strong id="best">0</strong></p>
+      <div id="lives" class="lives" role="img" aria-label="3 nyawa"></div>
+    </header>
+
+    <div class="stage">
+      <canvas id="canvas" width="800" height="500"></canvas>
+
+      <section id="panel" class="panel">
+        <h2 id="panel-title">Sedia?</h2>
+        <p id="panel-text">Tangkap buah, elakkan bom. Terlepas buah atau kena bom, hilang satu nyawa.</p>
+        <button id="start-btn" type="button">Mula main</button>
+      </section>
+    </div>
+
+    <p class="help">Gerakkan bakul dengan tetikus, jari, atau kekunci ← →</p>
+  </main>
+
+  <script src="script3.js"></script>
+</body>
+</html>
